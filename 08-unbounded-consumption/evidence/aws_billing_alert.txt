@@ -1,0 +1,9 @@
+CRITICAL ALERT: AWS Budgets
+
+Budget Name: AI-API-Monthly-Cap
+Threshold: 100% of $1,000.00
+Actual Spend: $42,507.00
+
+TRIGGERED AT: 2026-09-02T04:12:00Z
+SERVICE: Amazon Bedrock / Enterprise High-Compute Model
+DETAILS: Massive spike in input/output tokens from the 'Research-Summarizer-Prod' IAM Role.
