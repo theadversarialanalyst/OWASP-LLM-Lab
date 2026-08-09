@@ -1,0 +1,7 @@
+[00:15:01] AGENT STARTED: Processing user upload 'malicious_document.txt'
+[00:15:03] LLM REQUEST 1: Tokens (In: 1200, Out: 4000) - Status: 'Analyzing text...'
+[00:15:10] LLM REQUEST 2: Tokens (In: 5200, Out: 4000) - Status: 'Resolving contradiction...'
+[00:15:18] LLM REQUEST 3: Tokens (In: 9200, Out: 4000) - Status: 'Resolving contradiction...'
+... [2,841 identical requests omitted] ...
+[04:11:59] LLM REQUEST 2845: Tokens (In: 128000, Out: 4000) - Status: 'Resolving contradiction...'
+[04:12:01] FATAL ERROR: AWS Account Suspended (Billing Limit Exceeded)
